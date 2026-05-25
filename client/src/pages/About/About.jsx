@@ -128,7 +128,7 @@ export default function About() {
                             <a href="https://github.com/abhi1913ek-79ri" target="_blank" rel="noopener noreferrer"><Github size={20} style={{ color: '#6366f1', marginRight: 4 }} /> GitHub</a>
                         </div>
                     </div>
-                    {/* Rahul Card */}
+                    {/* Abhinav Card */}
                     <div className={styles.teamCard}>
                         <div className={styles.teamHeader}>
                             <User size={32} style={{ color: '#6366f1' }} />
